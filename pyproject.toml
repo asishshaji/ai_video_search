@@ -1,0 +1,12 @@
+[project]
+name = "ai-video-search"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "jupyter>=1.1.1",
+    "open-clip-torch>=3.3.0",
+    "qdrant-client>=1.17.1",
+    "twelvelabs>=1.2.2",
+]
